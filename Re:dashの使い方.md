@@ -1,4 +1,4 @@
-リンクを開くとログイン画面が出てきます。  
+[リンク](http://34.80.124.18/queries/new)を開くとログイン画面が出てきます。  
   
 ![ログイン画面](https://raw.githubusercontent.com/YokoMasa/sql-traning/master/images/redash1.png)
 
